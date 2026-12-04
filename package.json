@@ -10,8 +10,8 @@
   "license": "MIT",
   "type": "commonjs",
   "devDependencies": {
-    "eslint": "10.15.0",
-    "vitest": "5.1.1",
+    "eslint": "10.16.0",
+    "vitest": "5.1.2",
     "web-ext": "10.8.0"
   }
 }
